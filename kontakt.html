@@ -62,7 +62,8 @@
           <div class="form-card reveal">
             <span class="eyebrow">Für Unternehmen</span>
             <h2 class="form-title">Anfrage für Restaurants &amp; Handel</h2>
-            <form data-validate action="#" method="post" novalidate>
+            <form data-validate data-kontakt action="/api/kontakt" method="post" novalidate>
+              <div style="position:absolute;left:-9999px;" aria-hidden="true"><label>Bitte leer lassen <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
               <div class="form-row">
                 <div class="form-group">
                   <label class="form-label" for="b2b-vorname">Vorname <span aria-hidden="true">*</span></label>
@@ -151,6 +152,8 @@
                   autocomplete="off"
                 ></textarea>
               </div>
+              <p style="font-size:.9rem;color:var(--text-muted);margin-bottom:1rem;">Wir nutzen Ihre Angaben nur, um Ihre Anfrage zu beantworten. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
+              <p class="form-status" role="status" hidden></p>
               <button type="submit" class="btn btn-primary">Anfrage senden</button>
             </form>
           </div>
@@ -159,7 +162,8 @@
           <div class="form-card reveal reveal-delay-1">
             <span class="eyebrow">Für Privatkunden</span>
             <h2 class="form-title">Anfrage für Privatkunden</h2>
-            <form data-validate action="#" method="post" novalidate>
+            <form data-validate data-kontakt action="/api/kontakt" method="post" novalidate>
+              <div style="position:absolute;left:-9999px;" aria-hidden="true"><label>Bitte leer lassen <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
               <div class="form-row">
                 <div class="form-group">
                   <label class="form-label" for="p-vorname">Vorname <span aria-hidden="true">*</span></label>
@@ -219,6 +223,8 @@
                   autocomplete="off"
                 ></textarea>
               </div>
+              <p style="font-size:.9rem;color:var(--text-muted);margin-bottom:1rem;">Wir nutzen Ihre Angaben nur, um Ihre Anfrage zu beantworten. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
+              <p class="form-status" role="status" hidden></p>
               <button type="submit" class="btn btn-primary">Nachricht senden</button>
             </form>
           </div>

@@ -161,6 +161,40 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 })();
 
 /* ── 6. CONTACT FORM VALIDATION ────────────────────────────── */
+function showStatus(form, text, ok) {
+  const box = form.querySelector('.form-status');
+  if (!box) return;
+  box.hidden = false;
+  box.textContent = text;
+  box.style.cssText = 'padding:.9rem 1.1rem;border-radius:12px;margin-bottom:1rem;line-height:1.5;'
+    + (ok ? 'background:#eaf4d8;color:#2d4a08;' : 'background:#fdecea;color:#8a1c12;');
+}
+
+// Erfolg wird nur gemeldet, wenn der Server die Mail wirklich verschickt hat
+async function sendForm(form) {
+  const btn = form.querySelector('button[type="submit"]');
+  const label = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'Wird gesendet …';
+  let status = 0;
+  try {
+    const res = await fetch(form.action, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(new FormData(form)))
+    });
+    status = res.ok && (await res.json()).ok ? 200 : res.status;
+  } catch (err) { /* keine Verbindung */ }
+  btn.disabled = false;
+  btn.textContent = label;
+  if (status === 200) {
+    form.reset();
+    showStatus(form, 'Danke! Ihre Nachricht ist bei uns angekommen. Wir melden uns so bald wie möglich.', true);
+  } else {
+    showStatus(form, 'Ihre Nachricht konnte leider nicht gesendet werden. Bitte schreiben Sie uns direkt an hello@eifelgreens.be oder rufen Sie an: 0474 42 20 70.', false);
+  }
+}
+
 document.querySelectorAll('form[data-validate]').forEach(form => {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -169,7 +203,7 @@ document.querySelectorAll('form[data-validate]').forEach(form => {
     form.querySelectorAll('[required]').forEach(field => {
       const group = field.closest('.form-group');
       const err = group?.querySelector('.form-error');
-      if (!field.value.trim()) {
+      if (!field.value.trim() || (field.type === 'email' && !field.checkValidity())) {
         valid = false;
         field.style.borderColor = '#e05050';
         if (err) err.style.display = 'block';
@@ -179,14 +213,8 @@ document.querySelectorAll('form[data-validate]').forEach(form => {
       }
     });
 
-    if (valid) {
-      const btn = form.querySelector('button[type="submit"]');
-      if (btn) {
-        btn.textContent = '✓ Nachricht gesendet';
-        btn.style.background = '#588018';
-        btn.disabled = true;
-      }
-    }
+    if (valid) sendForm(form);
+    else showStatus(form, 'Bitte füllen Sie die rot markierten Felder richtig aus.', false);
   });
 
   // Live clear error on input

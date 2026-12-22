@@ -20,9 +20,13 @@ const PAGES = ['index', 'microgreens', 'gastronomie', 'mixes', 'was-sind-microgr
   'ueber-uns', 'kontakt', 'impressum', 'datenschutz', 'agb'];
 PAGES.forEach(p => app.get(['/' + p, '/' + p + '.html'], page(p + '.html')));
 
+app.post('/api/kontakt', express.json({ limit: '20kb' }), require('./kontakt-mail'));
+
 app.use((req, res) => res.status(404).sendFile(path.join(root, '404.html')));
 
 const PORT = process.env.PORT || 3000;
+app.use((err, req, res, next) => res.status(err.status || 500).json({ ok: false }));
+
 app.listen(PORT, () => {
   console.log(`Eifel Greens läuft auf Port ${PORT}`);
 });
