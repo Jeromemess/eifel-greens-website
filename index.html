@@ -4,11 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eifel Greens – Microgreens aus der Eifel</title>
+  <link rel="canonical" href="https://www.eifelgreens.be/" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/images/web/favicon-48.png" />
+  <link rel="apple-touch-icon" href="/images/web/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Eifel Greens – Microgreens aus der Eifel" />
+  <meta property="og:description" content="Microgreens aus der Eifel: lebende Trays für Restaurants, Packungen für Handel und Privat. Frisch, lokal, unbehandelt." />
+  <meta property="og:url" content="https://www.eifelgreens.be/" />
+  <meta property="og:image" content="https://www.eifelgreens.be/images/web/og.jpg" />
   <meta name="description" content="Microgreens aus der Eifel: lebende Trays für Restaurants, Packungen für Handel und Privat. Frisch, lokal, unbehandelt." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/home.css" />
   <style>
     /* Home – Info-Card Icon Overrides & Animationen */
     .info-card { text-align: center; }
@@ -32,6 +41,7 @@
     .idx-wave-2  { animation: idx-wave 2.2s ease-in-out infinite .4s; }
     .idx-wave-3  { animation: idx-wave 2.2s ease-in-out infinite .8s; }
   </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Eifel Greens","url":"https://www.eifelgreens.be/","image":"https://www.eifelgreens.be/images/web/og.jpg","email":"eifelgreens@outlook.de","telephone":"+32474422070","address":{"@type":"PostalAddress","addressRegion":"Eifel","addressCountry":"BE"}}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
@@ -60,86 +70,38 @@
 
   <main id="main">
     <!-- HERO -->
-    <section class="hero" aria-label="Willkommen bei Eifel Greens">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="hero-grid-lines" aria-hidden="true"></div>
-
-      <!-- Spotlight folgt der Maus -->
-      <div class="hero-cursor-spotlight" id="heroCursorSpotlight" aria-hidden="true"></div>
-
-      <!-- Großes Microgreen – folgt dem Mauspfeil mit Spring-Physik -->
-      <div class="hero-plant-wrap hero-anim-5" aria-hidden="true">
-        <div class="hero-plant-inner" id="heroPlantInner">
-          <svg viewBox="0 0 420 560" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- Boden-Glühen -->
-            <ellipse cx="210" cy="540" rx="200" ry="14" fill="rgba(112,160,32,.18)"/>
-
-            <!-- Pflanze 1: ganz links, klein -->
-            <path d="M45,545 C45,510 43,475 40,430" stroke="#3A6E10" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-            <ellipse cx="24" cy="416" rx="26" ry="13" fill="#70A020" transform="rotate(-40 24 416)"/>
-            <ellipse cx="58" cy="418" rx="26" ry="13" fill="#5A8A18" transform="rotate(40 58 418)"/>
-
-            <!-- Pflanze 2: mittelgroß -->
-            <path d="M92,548 C93,500 91,445 87,375" stroke="#2E6008" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-            <ellipse cx="66" cy="360" rx="30" ry="14" fill="#80B030" transform="rotate(-36 66 360)"/>
-            <ellipse cx="110" cy="362" rx="30" ry="14" fill="#70A020" transform="rotate(36 110 362)"/>
-
-            <!-- Pflanze 3: groß, links-mitte -->
-            <path d="M150,550 C151,488 149,408 144,305" stroke="#265A06" stroke-width="3.8" stroke-linecap="round" fill="none"/>
-            <ellipse cx="118" cy="288" rx="36" ry="17" fill="#9DD84A" transform="rotate(-32 118 288)"/>
-            <ellipse cx="178" cy="291" rx="36" ry="17" fill="#80B830" transform="rotate(32 178 291)"/>
-            <!-- Seitenblatt -->
-            <ellipse cx="144" cy="370" rx="22" ry="11" fill="#78B020" transform="rotate(-52 144 370)"/>
-            <ellipse cx="157" cy="365" rx="22" ry="11" fill="#90C840" transform="rotate(46 157 365)"/>
-
-            <!-- Pflanze 4: mittel, mitte -->
-            <path d="M202,549 C203,500 201,440 197,368" stroke="#305808" stroke-width="3.4" stroke-linecap="round" fill="none"/>
-            <ellipse cx="174" cy="352" rx="32" ry="15" fill="#70A020" transform="rotate(-34 174 352)"/>
-            <ellipse cx="224" cy="354" rx="32" ry="15" fill="#90C840" transform="rotate(34 224 354)"/>
-
-            <!-- Pflanze 5: HÖCHSTE, mitte-rechts – Hauptfokus -->
-            <path d="M258,551 C260,470 258,368 252,240" stroke="#1C5004" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-            <ellipse cx="222" cy="222" rx="42" ry="20" fill="#B0E050" transform="rotate(-30 222 222)"/>
-            <ellipse cx="290" cy="226" rx="42" ry="20" fill="#90C838" transform="rotate(30 290 226)"/>
-            <!-- Seitenblätter am Hauptstamm -->
-            <ellipse cx="252" cy="320" rx="25" ry="12" fill="#80B028" transform="rotate(-48 252 320)"/>
-            <ellipse cx="268" cy="314" rx="25" ry="12" fill="#A0D040" transform="rotate(44 268 314)"/>
-            <ellipse cx="254" cy="420" rx="20" ry="10" fill="#70A020" transform="rotate(-50 254 420)"/>
-            <ellipse cx="266" cy="415" rx="20" ry="10" fill="#88C030" transform="rotate(46 266 415)"/>
-
-            <!-- Pflanze 6: mittelgroß, rechts-mitte -->
-            <path d="M312,549 C313,498 311,435 307,345" stroke="#2A6008" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-            <ellipse cx="283" cy="329" rx="33" ry="15" fill="#80B030" transform="rotate(-33 283 329)"/>
-            <ellipse cx="336" cy="332" rx="33" ry="15" fill="#70A020" transform="rotate(33 336 332)"/>
-
-            <!-- Pflanze 7: kleiner, rechts -->
-            <path d="M360,547 C361,508 359,466 355,400" stroke="#3A7010" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-            <ellipse cx="335" cy="385" rx="27" ry="13" fill="#9DD84A" transform="rotate(-37 335 385)"/>
-            <ellipse cx="378" cy="387" rx="27" ry="13" fill="#70A020" transform="rotate(37 378 387)"/>
-
-            <!-- Pflanze 8: ganz rechts, kurz -->
-            <path d="M398,546 C398,518 397,485 395,450" stroke="#3A6E10" stroke-width="2.4" stroke-linecap="round" fill="none"/>
-            <ellipse cx="380" cy="437" rx="22" ry="11" fill="#80B830" transform="rotate(-36 380 437)"/>
-            <ellipse cx="412" cy="439" rx="22" ry="11" fill="#70A020" transform="rotate(36 412 439)"/>
-
-            <!-- Zarte Tautropfen-Glanzpunkte auf den großen Blättern -->
-            <circle cx="234" cy="215" r="3.5" fill="rgba(255,255,255,.45)"/>
-            <circle cx="278" cy="220" r="2.5" fill="rgba(255,255,255,.35)"/>
-            <circle cx="120" cy="282" r="2.5" fill="rgba(255,255,255,.30)"/>
-          </svg>
-        </div>
+    <section class="vhero" aria-label="Willkommen bei Eifel Greens">
+      <div class="vhero-media" aria-hidden="true">
+        <picture><source media="(max-width: 860px)" srcset="images/web/hero-m.webp"><img src="images/web/hero-d.webp" alt="" fetchpriority="high"></picture>
+        <video id="heroVideo" muted loop playsinline preload="none" data-desktop="images/web/hero-d.mp4" data-mobile="images/web/hero-m.mp4"></video>
       </div>
+      <div class="vhero-shade" aria-hidden="true"></div>
       <div class="container">
-        <div class="hero-content" style="text-align:center;max-width:720px;margin:0 auto;">
-          <p class="eyebrow hero-anim-1" style="justify-content:center;">Gewachsen in der Eifel</p>
-          <h1 class="hero-anim-2">Microgreens aus der Eifel<br><em>frisch, lokal, lecker.</em></h1>
-          <p class="hero-desc hero-anim-3">Jung geerntete Greens mit intensivem Aroma, für Restaurants, Handel und Zuhause. Wöchentlich frisch aus unserer Farm in der Eifel.</p>
-          <div class="btn-group hero-anim-4" style="justify-content:center;">
-            <a href="microgreens.html#restaurants" class="btn btn-primary">Für Restaurants</a>
-            <a href="microgreens.html#handel" class="btn btn-orange">Für Handel</a>
-            <a href="microgreens.html#privat" class="btn btn-teal">Für Privat</a>
-          </div>
-        </div>
+        <h1 class="vhero-title"><span class="vline"><span>Microgreens</span></span> <span class="vline"><span>aus der Eifel</span></span> <span class="vline"><span><em>frisch, lokal, lecker.</em></span></span></h1>
+        <p class="vhero-desc vhero-in">Jung geerntete Greens mit intensivem Aroma, für Restaurants, Handel und Zuhause. Wöchentlich frisch aus unserer Farm in der Eifel.</p>
+        <nav class="leaf-nav vhero-in" aria-label="Angebote">
+          <a class="leaf leaf-1" href="microgreens.html#restaurants"><img src="images/web/tray-s.webp" alt="" style="object-position:50% 56%"><span><b>Restaurants</b><small>Lebende Trays</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="leaf leaf-2" href="microgreens.html#handel"><img src="images/web/dose-s.webp" alt="" style="object-position:50% 22%"><span><b>Handel</b><small>Fertig verpackt</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="leaf leaf-3" href="microgreens.html#privat"><img src="images/web/gourmet-s.webp" alt="" style="object-position:50% 52%"><span><b>Privat</b><small>Für zuhause</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </nav>
+      </div>
+      <div class="vhero-foot vhero-in"><div class="container">
+        <a href="#micro-h" class="vhero-scroll"><i aria-hidden="true"></i>Entdecken</a>
+        <button type="button" class="motion-toggle" id="motionToggle">Pause</button>
+      </div></div>
+    </section>
+
+    <!-- FOTOSTREIFEN -->
+    <section class="pstrip" aria-label="Eindrücke aus unserer Farm">
+      <div class="pstrip-track" id="pstripTrack">
+        <figure class="pcard"><img src="images/web/tray.webp" alt="Hand hält ein Tray mit roten Microgreens" loading="lazy" decoding="async"><figcaption>Aus unserer Farm</figcaption></figure>
+        <figure class="pcard"><img src="images/web/garten-1.webp" alt="Unser Garten in der Eifel" loading="lazy" decoding="async"><figcaption>Unser Garten</figcaption></figure>
+        <figure class="pcard"><img src="images/web/abfuellen.webp" alt="Microgreens werden in eine Dose gefüllt" loading="lazy" decoding="async"><figcaption>Von Hand abgefüllt</figcaption></figure>
+        <figure class="pcard"><img src="images/web/gourmet.webp" alt="Gourmet Mix" loading="lazy" decoding="async"><figcaption>Gourmet Mix</figcaption></figure>
+        <figure class="pcard"><img src="images/web/garten-2.webp" alt="Gemüsebeete im Garten" loading="lazy" decoding="async"><figcaption>Saisonal und lokal</figcaption></figure>
+        <figure class="pcard"><img src="images/web/dose.webp" alt="Aroma Mix in der Dose" loading="lazy" decoding="async"><figcaption>Aroma Mix</figcaption></figure>
+        <figure class="pcard"><img src="images/web/vital.webp" alt="Vital Mix" loading="lazy" decoding="async"><figcaption>Vital Mix</figcaption></figure>
+        <figure class="pcard"><img src="images/web/garten-3.webp" alt="Frisch geerntetes Gemüse" loading="lazy" decoding="async"><figcaption>Eifelgemüse</figcaption></figure>
       </div>
     </section>
 
@@ -224,82 +186,70 @@
     </section>
 
     <!-- DIE 3 MIXES -->
-    <section class="section bg-cream" aria-labelledby="mixes-h">
-      <div class="container">
-        <div class="section-header center reveal">
-          <p class="eyebrow">Unsere Produkte</p>
-          <h2 id="mixes-h">Die drei Mixes</h2>
-          <p class="lead">Drei sorgfältig zusammengestellte Mischungen für jeden Anlass und Geschmack.</p>
+    <section aria-labelledby="mixes-h">
+      <div class="stages-head"><div class="container"><div class="section-header center reveal">
+        <p class="eyebrow">Unsere Produkte</p>
+        <h2 id="mixes-h">Die drei Mixes</h2>
+        <p class="lead">Drei sorgfältig zusammengestellte Mischungen für jeden Anlass und Geschmack.</p>
+      </div></div></div>
+      <article class="stage stage-aroma">
+        <div class="stage-word" aria-hidden="true">Aroma</div>
+        <div class="container">
+          <div class="stage-visual"><div class="stage-disc"><img src="images/web/aroma.webp" alt="Aroma Mix, frisch geerntet" loading="lazy" decoding="async"></div><span class="stage-chip">Radieschen Grün</span><span class="stage-chip">Radieschen Pink</span><span class="stage-chip">Radieschen Violett</span></div>
+          <div>
+            <h3>Aroma</h3>
+            <p class="stage-claim">Würzig, pfeffrig, frisch</p>
+            <p class="stage-desc">Drei Sorten Radieschen-Microgreens vereinen sich zu einem lebhaften, würzigen Mix, ideal als Finish für viele Gerichte.</p>
+            <div class="stage-tags"><span>Bowls</span><span>Sandwiches</span><span>Carpaccio</span><span>Salate</span></div>
+            <a href="mixes.html#aroma" class="pill pill-ink">Aroma Mix entdecken</a>
+          </div>
         </div>
-        <div class="grid-3">
-          <article class="mix-card reveal reveal-delay-1">
-            <div class="mix-band aroma">
-              <div class="mix-band-left"><div class="mix-band-title">Aroma Mix</div><div class="mix-band-sub">Würzig · Pfeffrig · Frisch</div></div>
-            </div>
-            <div class="mix-body">
-              <p class="mix-desc">Drei Sorten Radieschen-Microgreens vereinen sich zu einem lebhaften, würzigen Mix, ideal als Finish für viele Gerichte.</p>
-              <div class="mix-tags"><span class="mix-tag">Bowls</span><span class="mix-tag">Sandwiches</span><span class="mix-tag">Carpaccio</span><span class="mix-tag">Salate</span></div>
-              <div class="mix-ingredients"><span class="mix-ingredients-label">Zutaten</span>Radieschen Grün, Pink, Violett</div>
-              <div class="mix-btn"><a href="mixes.html#aroma" class="btn btn-primary btn-sm">Aroma Mix entdecken</a></div>
-            </div>
-          </article>
-          <article class="mix-card reveal reveal-delay-2">
-            <div class="mix-band gourmet">
-              <div class="mix-band-left"><div class="mix-band-title">Gourmet Mix</div><div class="mix-band-sub">Fein · Elegant · Komplex</div></div>
-            </div>
-            <div class="mix-body">
-              <p class="mix-desc">Rucola, Rotkohl, Kohlrabi und Brunnenkresse, eine raffinierte Komposition für die anspruchsvolle Küche.</p>
-              <div class="mix-tags"><span class="mix-tag">Fine Dining</span><span class="mix-tag">Tartare</span><span class="mix-tag">Lachs</span><span class="mix-tag">Steak</span></div>
-              <div class="mix-ingredients"><span class="mix-ingredients-label">Zutaten</span>Rucola, Rotkohl, Kohlrabi, Brunnenkresse</div>
-              <div class="mix-btn"><a href="mixes.html#gourmet" class="btn btn-orange btn-sm">Gourmet Mix entdecken</a></div>
-            </div>
-          </article>
-          <article class="mix-card reveal reveal-delay-3">
-            <div class="mix-band vital">
-              <div class="mix-band-left"><div class="mix-band-title">Vital Mix</div><div class="mix-band-sub">Kraftvoll · Nährstoffreich</div></div>
-            </div>
-            <div class="mix-body">
-              <p class="mix-desc">Unser reichhaltigster Mix: Radieschen, Erbsen, Sonnenblumen, Amaranth, Brokkoli und Kapuzinerkresse.</p>
-              <div class="mix-tags"><span class="mix-tag">Bowls</span><span class="mix-tag">Smoothies</span><span class="mix-tag">Frühstück</span><span class="mix-tag">Wraps</span></div>
-              <div class="mix-ingredients"><span class="mix-ingredients-label">Zutaten</span>Radieschen, Erbsen, Sonnenblume, Amaranth, Brokkoli, Kapuziner</div>
-              <div class="mix-btn"><a href="mixes.html#vital" class="btn btn-teal btn-sm">Vital Mix entdecken</a></div>
-            </div>
-          </article>
+      </article>
+      <article class="stage stage-gourmet">
+        <div class="stage-word" aria-hidden="true">Gourmet</div>
+        <div class="container">
+          <div class="stage-visual"><div class="stage-disc"><img src="images/web/gourmet.webp" alt="Gourmet Mix, frisch geerntet" loading="lazy" decoding="async"></div><span class="stage-chip">Rucola</span><span class="stage-chip">Rotkohl</span><span class="stage-chip">Kohlrabi</span><span class="stage-chip">Brunnenkresse</span></div>
+          <div>
+            <h3>Gourmet</h3>
+            <p class="stage-claim">Fein, elegant, komplex</p>
+            <p class="stage-desc">Rucola, Rotkohl, Kohlrabi und Brunnenkresse, eine raffinierte Komposition für die anspruchsvolle Küche.</p>
+            <div class="stage-tags"><span>Fine Dining</span><span>Tartare</span><span>Lachs</span><span>Steak</span></div>
+            <a href="mixes.html#gourmet" class="pill pill-ink">Gourmet Mix entdecken</a>
+          </div>
         </div>
-        <div style="text-align:center;margin-top:2.5rem;" class="reveal reveal-delay-4">
-          <a href="mixes.html" class="btn btn-dark">Alle Mixes entdecken</a>
+      </article>
+      <article class="stage stage-vital">
+        <div class="stage-word" aria-hidden="true">Vital</div>
+        <div class="container">
+          <div class="stage-visual"><div class="stage-disc"><img src="images/web/vital.webp" alt="Vital Mix, frisch geerntet" loading="lazy" decoding="async"></div><span class="stage-chip">Radieschen</span><span class="stage-chip">Erbsen</span><span class="stage-chip">Sonnenblume</span><span class="stage-chip">Amaranth</span><span class="stage-chip">Brokkoli</span><span class="stage-chip">Kapuziner</span></div>
+          <div>
+            <h3>Vital</h3>
+            <p class="stage-claim">Kraftvoll, nährstoffreich</p>
+            <p class="stage-desc">Unser reichhaltigster Mix: Radieschen, Erbsen, Sonnenblumen, Amaranth, Brokkoli und Kapuzinerkresse.</p>
+            <div class="stage-tags"><span>Bowls</span><span>Smoothies</span><span>Frühstück</span><span>Wraps</span></div>
+            <a href="mixes.html#vital" class="pill pill-ink">Vital Mix entdecken</a>
+          </div>
         </div>
-      </div>
+      </article>
     </section>
 
     <!-- WIE KAUFEN -->
-    <section class="section bg-white" aria-labelledby="buy-h">
+    <section class="gastro" aria-labelledby="buy-h">
+      <div class="gastro-photo"><img src="images/web/tray.webp" alt="Lebendes Tray mit roten Microgreens in unserer Farm" loading="lazy" decoding="async"></div>
+      <div class="gastro-body reveal">
+        <h2 id="buy-h">Für Küchen, die Frische <em>ernst nehmen.</em></h2>
+        <ul>
+          <li><b>Lebende Trays</b>1010 und 1020 Trays direkt in Ihre Küche. Maximale Frische, schneiden Sie nach Bedarf.</li>
+          <li><b>19 Sorten zur Auswahl</b>Stellen Sie zusammen, was zu Ihrer Karte passt.</li>
+          <li><b>Wöchentlich frisch</b>Jede Woche aus unserer Farm in der Eifel, ohne langen Transportweg.</li>
+        </ul>
+        <div class="gastro-btns"><a href="gastronomie.html" class="pill pill-lime">Alle Sorten ansehen</a><a href="kontakt.html" class="pill pill-line">Anfrage stellen</a></div>
+      </div>
+    </section>
+    <section class="ways" aria-label="Für Handel und Privatkunden">
       <div class="container">
-        <div class="section-header center reveal">
-          <p class="eyebrow">Wie bestellen?</p>
-          <h2 id="buy-h">Für jeden den richtigen Weg</h2>
-          <p class="lead">Ob Profiküche, Einzelhandel oder Zuhause: wir liefern das Richtige.</p>
-        </div>
-        <div class="grid-3 buy-grid">
-          <div class="buy-card reveal reveal-delay-1" style="background:#f2f8ea;border-top:3px solid var(--green);">
-            <span class="buy-card-tag" style="color:var(--green-dark);font-size:0.95rem;font-weight:700;">Restaurants &amp; Gastronomie</span>
-            <h3 style="font-size:1.5rem;color:var(--green-dark);">Lebende Trays</h3>
-            <p style="font-size:1rem;line-height:1.7;">1010 und 1020 Trays direkt in Ihre Küche. Maximale Frische, schneiden Sie nach Bedarf.</p>
-            <a href="microgreens.html#restaurants" class="btn btn-primary btn-sm">Mehr erfahren</a>
-          </div>
-          <div class="buy-card reveal reveal-delay-2" style="background:#fdf6ec;border-top:3px solid var(--orange);">
-            <span class="buy-card-tag" style="color:var(--orange-dark);font-size:0.95rem;font-weight:700;">Handel &amp; Supermärkte</span>
-            <h3 style="font-size:1.5rem;color:var(--orange-dark);">Fertig verpackt</h3>
-            <p style="font-size:1rem;line-height:1.7;">Sauber etikettiert und verkaufsfertig, ideal für Bio-Läden, Hofläden und Supermärkte.</p>
-            <a href="microgreens.html#handel" class="btn btn-orange btn-sm">Mehr erfahren</a>
-          </div>
-          <div class="buy-card reveal reveal-delay-3" style="background:#edf7f7;border-top:3px solid var(--teal);">
-            <span class="buy-card-tag" style="color:var(--teal-dark);font-size:0.95rem;font-weight:700;">Privatkunden</span>
-            <h3 style="font-size:1.5rem;color:var(--teal-dark);">Für zuhause</h3>
-            <p style="font-size:1rem;line-height:1.7;">Unsere drei Mixes in handlichen Packungsgrößen, einfach bestellen und genießen.</p>
-            <a href="microgreens.html#privat" class="btn btn-teal btn-sm">Mehr erfahren</a>
-          </div>
-        </div>
+        <div class="way reveal"><img src="images/web/dose.webp" alt="" loading="lazy" decoding="async"><span class="way-tag">Handel &amp; Supermärkte</span><h3>Fertig verpackt</h3><p>Sauber etikettiert und verkaufsfertig, ideal für Bio-Läden, Hofläden und Supermärkte.</p><a href="microgreens.html#handel" class="pill pill-lime">Für den Handel</a></div>
+        <div class="way reveal reveal-delay-2"><img src="images/web/abfuellen.webp" alt="" loading="lazy" decoding="async"><span class="way-tag">Privatkunden</span><h3>Für zuhause</h3><p>Unsere drei Mixes in handlichen Packungsgrößen, einfach bestellen und genießen.</p><a href="microgreens.html#privat" class="pill pill-lime">Für zuhause</a></div>
       </div>
     </section>
 
@@ -308,7 +258,7 @@
       <div class="container">
         <div class="split-layout">
           <div class="split-visual reveal">
-            <img src="images/Garten 1.jpeg" alt="Frischer Garten in der Eifel – saisonales Gemüse direkt vom Feld" loading="lazy" />
+            <img src="images/web/garten-1.webp" alt="Frischer Garten in der Eifel – saisonales Gemüse direkt vom Feld" loading="lazy" />
           </div>
           <div class="reveal reveal-delay-2">
             <p class="eyebrow">Frisch aus dem Eifelgarten</p>
@@ -383,7 +333,7 @@
         </div>
         <div class="footer-col">
           <h3 class="footer-col-title">Kontakt</h3>
-          <address>Eifel Greens<br>Jérôme Messerich<br>Eifelregion, Belgien<br><br><a href="mailto:eifelgreens@outlook.de">eifelgreens@outlook.de</a><br><a href="tel:+3204744 22070">04744 22 070</a></address>
+          <address>Eifel Greens<br>Jérôme Messerich<br>Eifelregion, Belgien<br><br><a href="mailto:eifelgreens@outlook.de">eifelgreens@outlook.de</a><br><a href="tel:+32474422070">04744 22 070</a></address>
         </div>
       </div>
       <div class="footer-bottom">
@@ -393,5 +343,6 @@
     </div>
   </footer>
   <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

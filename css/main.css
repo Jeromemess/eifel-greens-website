@@ -1091,25 +1091,8 @@ strong { font-weight: 600; }
   .split-layout.reverse { direction: ltr; }
 }
 
-@media (max-width: 768px) {
-  :root {
-    --sp-32: 4.5rem;
-    --sp-24: 3rem;
-    --sp-20: 3rem;
-    --sp-16: 2.5rem;
-    --sp-12: 2rem;
-    --nav-h: 64px;
-  }
-
-  /* Base font size reduction for mobile */
-  html { font-size: 16px; }
-
-  /* Container padding on all mobile sizes */
-  .container, .container-sm { padding: 0 var(--sp-5); }
-
-  /* ── MOBILE NAV ── */
-  /* Remove backdrop-filter so nav-links (position:fixed) is positioned
-     relative to the viewport, not the nav element */
+/* Menü als Burger schon auf Tablets, sonst wird es rechts abgeschnitten */
+@media (max-width: 1000px) {
   .nav {
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
@@ -1150,6 +1133,27 @@ strong { font-weight: 600; }
     text-align: center;
     justify-content: center;
   }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --sp-32: 4.5rem;
+    --sp-24: 3rem;
+    --sp-20: 3rem;
+    --sp-16: 2.5rem;
+    --sp-12: 2rem;
+    --nav-h: 64px;
+  }
+
+  /* Base font size reduction for mobile */
+  html { font-size: 16px; }
+
+  /* Container padding on all mobile sizes */
+  .container, .container-sm { padding: 0 var(--sp-5); }
+
+  /* ── MOBILE NAV ── */
+  /* Remove backdrop-filter so nav-links (position:fixed) is positioned
+     relative to the viewport, not the nav element */
 
   /* ── TYPOGRAPHY ── */
   h1 { font-size: clamp(1.9rem, 8vw, 2.6rem); }

@@ -20,7 +20,7 @@ const navLinks  = document.getElementById('navLinks');
 })();
 
 // Transparent nav on hero pages (auto-detects .hero or .page-hero)
-const hasHero = document.querySelector('.hero');
+const hasHero = document.querySelector('.hero, .vhero');
 if (hasHero && nav) {
   const toggleTransparent = () => {
     nav.classList.toggle('is-transparent', window.scrollY < 60);
